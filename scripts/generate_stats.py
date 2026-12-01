@@ -504,33 +504,35 @@ def gen_monthly_bars(monthly: dict, year: int) -> str:
     return svg
 
 
-# ── 4b. Smooth Day-Wise Activity Graph ──────────────────────────────────────────
+# ── 4b. Smooth Day-Wise Activity Graph (Orange Theme) ──────────────────────────
 
-def gen_daily_activity_graph(all_days: list, window: int = 35) -> str:
+def gen_daily_activity_graph(all_days: list, window: int = 31) -> str:
     today = datetime.date.today()
     past_days = [d for d in all_days if datetime.date.fromisoformat(d["date"]) <= today]
     if not past_days:
         past_days = all_days
 
     recent_days = past_days[-window:] if len(past_days) >= window else past_days
-    counts = [d["contributionCount"] for d in recent_days]
-    total_w = sum(counts)
-    active_days_w = sum(1 for c in counts if c > 0)
-    max_c = max(counts) if counts and max(counts) > 0 else 10
-    y_max = max(max_c + 2, 10)
+    return gen_orange_activity_slice(recent_days)
+
+
+def gen_orange_activity_slice(days_slice: list) -> str:
+    counts = [d["contributionCount"] for d in days_slice]
+    max_c = max(counts) if counts and max(counts) > 0 else 5
+    y_max = max(5, ((max_c + 4) // 5) * 5)
 
     W = 860
-    H = 260
-    LEFT = 48
-    RIGHT = W - 28
-    BOTTOM = H - 48
-    TOP = 68
+    H = 240
+    LEFT = 52
+    RIGHT = W - 20
+    BOTTOM = H - 32
+    TOP = 25
     CHART_W = RIGHT - LEFT
     CHART_H = BOTTOM - TOP
 
-    N = len(recent_days)
+    N = len(days_slice)
     points = []
-    for i, d in enumerate(recent_days):
+    for i, d in enumerate(days_slice):
         x = LEFT + (i / max(1, N - 1)) * CHART_W
         count = d["contributionCount"]
         y = BOTTOM - (count / y_max) * CHART_H
@@ -546,8 +548,9 @@ def gen_daily_activity_graph(all_days: list, window: int = 35) -> str:
 
     area_d = path_d + f" L {points[-1][0]:.1f} {BOTTOM:.1f} L {points[0][0]:.1f} {BOTTOM:.1f} Z"
 
-    start_date_str = points[0][3].strftime("%b %d")
-    end_date_str = points[-1][3].strftime("%b %d, %Y")
+    start_date = points[0][3].strftime("%b %d")
+    end_date = points[-1][3].strftime("%b %d, %Y")
+    total_in_slice = sum(counts)
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
   <defs>
@@ -555,81 +558,51 @@ def gen_daily_activity_graph(all_days: list, window: int = 35) -> str:
       @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
       text {{ font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }}
     </style>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
+    <linearGradient id="areaGradOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9800" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#ff9800" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ff9800" stop-opacity="0.02"/>
     </linearGradient>
-    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00C6FF"/>
-      <stop offset="50%" stop-color="#0072FF"/>
-      <stop offset="100%" stop-color="#38ef7d"/>
-    </linearGradient>
-    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#00C6FF" stop-opacity="0.38"/>
-      <stop offset="50%" stop-color="#0072FF" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0072FF" stop-opacity="0.0"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#00C6FF" flood-opacity="0.65"/>
+    <filter id="glowOrange" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#ff9800" flood-opacity="0.75"/>
     </filter>
   </defs>
 
-  <!-- Background Card -->
-  <rect width="{W}" height="{H}" rx="14" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.2"/>
+  <!-- Background exactly matching screenshot #22272e -->
+  <rect width="{W}" height="{H}" rx="10" fill="#22272e" stroke="#373e47" stroke-width="1.2"/>
 
-  <!-- Card Header -->
-  <text x="24" y="32" fill="#f0f6fc" font-size="15" font-weight="700">📈 Day-Wise Contribution Activity</text>
-  <text x="24" y="50" fill="#8b949e" font-size="11">Daily Coding Velocity ({start_date_str} &#x2013; {end_date_str})</text>
+  <!-- Left Rotated Axis Label 'Contributions' -->
+  <text transform="translate(18, {TOP + CHART_H / 2}) rotate(-90)" fill="#ff9800" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="0.5">Contributions</text>
 
-  <!-- Stat Pills in Header -->
-  <g transform="translate({RIGHT - 300}, 20)">
-    <rect width="140" height="26" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1"/>
-    <circle cx="14" cy="13" r="4" fill="#38ef7d"/>
-    <text x="24" y="17" fill="#8b949e" font-size="11">Total:</text>
-    <text x="56" y="17" fill="#f0f6fc" font-size="11" font-weight="700">{total_w} commits</text>
-  </g>
-  <g transform="translate({RIGHT - 148}, 20)">
-    <rect width="148" height="26" rx="13" fill="#21262d" stroke="#30363d" stroke-width="1"/>
-    <circle cx="14" cy="13" r="4" fill="#00C6FF"/>
-    <text x="24" y="17" fill="#8b949e" font-size="11">Active Days:</text>
-    <text x="94" y="17" fill="#f0f6fc" font-size="11" font-weight="700">{active_days_w}/{N}</text>
-  </g>
+  <!-- Title & Meta -->
+  <text x="{RIGHT}" y="18" fill="#ff9800" opacity="0.85" font-size="11" text-anchor="end">{start_date} &#x2013; {end_date} &#x2022; {total_in_slice} contributions</text>
 '''
 
-    grid_steps = 4
-    for s in range(1, grid_steps + 1):
-        val = int((s / grid_steps) * y_max)
+    tick_step = 5 if y_max <= 25 else (10 if y_max > 40 else 5)
+    ticks = list(range(0, y_max + 1, tick_step))
+    if ticks[-1] < y_max:
+        ticks.append(y_max)
+
+    for val in ticks:
         gy = BOTTOM - (val / y_max) * CHART_H
-        svg += f'  <line x1="{LEFT}" y1="{gy:.1f}" x2="{RIGHT}" y2="{gy:.1f}" stroke="#21262d" stroke-width="1" stroke-dasharray="3 3"/>\n'
-        svg += f'  <text x="{LEFT - 10}" y="{gy + 4:.1f}" fill="#8b949e" font-size="10" font-weight="500" text-anchor="end">{val}</text>\n'
-
-    svg += f'  <line x1="{LEFT}" y1="{BOTTOM}" x2="{RIGHT}" y2="{BOTTOM}" stroke="#30363d" stroke-width="1.2"/>\n'
-    svg += f'  <text x="{LEFT - 10}" y="{BOTTOM + 4}" fill="#8b949e" font-size="10" font-weight="500" text-anchor="end">0</text>\n'
-
-    svg += f'  <path d="{area_d}" fill="url(#areaGrad)"/>\n'
-    svg += f'  <path d="{path_d}" fill="none" stroke="url(#lineGrad)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>\n'
-
-    label_step = max(1, N // 7)
-    for i in range(0, N, label_step):
-        x, y, count, dt = points[i]
-        date_lbl = dt.strftime("%b %d")
-        svg += f'  <line x1="{x:.1f}" y1="{BOTTOM}" x2="{x:.1f}" y2="{BOTTOM + 5}" stroke="#30363d" stroke-width="1"/>\n'
-        svg += f'  <text x="{x:.1f}" y="{BOTTOM + 18}" fill="#8b949e" font-size="10" text-anchor="middle">{date_lbl}</text>\n'
-    if (N - 1) % label_step != 0:
-        x, y, count, dt = points[-1]
-        date_lbl = dt.strftime("%b %d")
-        svg += f'  <line x1="{x:.1f}" y1="{BOTTOM}" x2="{x:.1f}" y2="{BOTTOM + 5}" stroke="#30363d" stroke-width="1"/>\n'
-        svg += f'  <text x="{x:.1f}" y="{BOTTOM + 18}" fill="#8b949e" font-size="10" text-anchor="middle">{date_lbl}</text>\n'
+        svg += f'  <line x1="{LEFT}" y1="{gy:.1f}" x2="{RIGHT}" y2="{gy:.1f}" stroke="#ff9800" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="1.5 3"/>\n'
+        svg += f'  <text x="{LEFT - 8}" y="{gy + 3.5:.1f}" fill="#ff9800" font-size="10" font-weight="500" text-anchor="end">{val}</text>\n'
 
     for x, y, count, dt in points:
-        date_tip = dt.strftime("%Y-%m-%d")
-        if count > 0:
-            if count >= max_c:
-                svg += f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="none" stroke="#38ef7d" stroke-width="1.5" stroke-opacity="0.8"/>\n'
-            svg += f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#00C6FF" stroke="#ffffff" stroke-width="2"><title>{date_tip}: {count} contributions</title></circle>\n'
-            svg += f'  <text x="{x:.1f}" y="{y - 8:.1f}" fill="#f0f6fc" font-size="10" font-weight="700" text-anchor="middle">{count}</text>\n'
-        else:
-            svg += f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="2" fill="#21262d"><title>{date_tip}: 0 contributions</title></circle>\n'
+        day_str = str(dt.day)
+        svg += f'  <line x1="{x:.1f}" y1="{TOP}" x2="{x:.1f}" y2="{BOTTOM}" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>\n'
+        svg += f'  <text x="{x:.1f}" y="{BOTTOM + 14}" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">{day_str}</text>\n'
+
+    svg += f'  <path d="{area_d}" fill="url(#areaGradOrange)"/>\n'
+    svg += f'  <path d="{path_d}" fill="none" stroke="#ff9800" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowOrange)"/>\n'
+
+    for x, y, count, dt in points:
+        date_tip = dt.strftime("%a, %b %d, %Y")
+        svg += f'''  <g>
+    <title>{date_tip}: {count} contributions</title>
+    <circle cx="{x:.1f}" cy="{y:.1f}" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="{x:.1f}" cy="{y:.1f}" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>\n'''
 
     svg += '</svg>\n'
     return svg
