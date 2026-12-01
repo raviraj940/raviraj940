@@ -260,67 +260,6 @@ and building data-driven solutions that tackle real-world challenges.
 
 <br>
 
----
-
-### 🧑‍💻 Most Used Languages
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=raviraj940&layout=donut-vertical&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C6FF&text_color=e6edf3&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=350"
-    height="260"
-    alt="Top Languages"
-  />
-  &nbsp;&nbsp;&nbsp;
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=raviraj940&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00C6FF&text_color=e6edf3&langs_count=10&card_width=380"
-    height="260"
-    alt="Top Languages Compact"
-  />
-</p>
-
-<br>
-
----
-
-### 🤖 Auto-Updated Analytics Charts
-
-> 📌 These charts are generated from the **GitHub GraphQL API** and auto-committed daily by [GitHub Actions](.github/workflows/github-wrapped.yml).
-
-<br>
-
-<p align="center"><b>📆 Month-Wise Contributions</b></p>
-
-<p align="center">
-  <img src="./assets/charts/monthly_bars.svg" alt="Month-Wise Contributions" width="98%"/>
-</p>
-
-<br>
-
-<p align="center"><b>🏆 Most Active Repositories</b></p>
-
-<p align="center">
-  <img src="./assets/charts/top_repos.svg" alt="Top Repositories" width="98%"/>
-</p>
-
-<hr>
-
-<!-- ========================= -->
-<!--      MACHINE LEARNING     -->
-<!-- ========================= -->
-
-<h2>🧠 Currently Learning</h2>
-
-<hr>
-
-<ul>
-<li>🔢 <b>Regression</b> — predicting continuous values from data</li>
-<li>🏷️ <b>Classification</b> — building intelligent decision systems</li>
-<li>🔵 <b>Clustering</b> — discovering hidden structure in datasets</li>
-<li>🧪 <b>Feature Engineering</b> — transforming raw data into model-ready inputs</li>
-<li>🤖 <b>Deep Learning</b> — exploring neural networks with TensorFlow</li>
-<li>📊 <b>Data Visualization</b> — telling stories through charts and dashboards</li>
-</ul>
-
 <hr>
 
 <!-- ========================= -->
@@ -457,5 +396,5 @@ width="100%"
 </p>
 
 <p align="center">
-  <sub>📊 GitHub Wrapped charts auto-updated daily via GitHub Actions • Last chart update: see <a href=".github/workflows/github-wrapped.yml">workflow</a></sub>
+  <sub>📊 Day-Wise Contribution Graph auto-updated daily via GitHub Actions • Last update: see <a href=".github/workflows/github-wrapped.yml">workflow</a></sub>
 </p>
