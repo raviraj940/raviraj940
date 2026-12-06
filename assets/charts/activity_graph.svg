@@ -20,8 +20,8 @@
   <!-- Left Rotated Axis Label 'Contributions' -->
   <text transform="translate(18, 116.5) rotate(-90)" fill="#ff9800" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="0.5">Contributions</text>
 
-  <!-- Title & Meta (top right subtle info) -->
-  <text x="840" y="18" fill="#ff9800" opacity="0.85" font-size="11" text-anchor="end">Oct 29 &#x2013; Nov 28, 2026 &#x2022; 71 contributions</text>
+  <!-- Title & Meta -->
+  <text x="840" y="18" fill="#ff9800" opacity="0.85" font-size="11" text-anchor="end">Nov 02 &#x2013; Dec 06, 2026 &#x2022; 87 contributions</text>
   <line x1="52" y1="208.0" x2="840" y2="208.0" stroke="#ff9800" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="1.5 3"/>
   <text x="44" y="211.5" fill="#ff9800" font-size="10" font-weight="500" text-anchor="end">0</text>
   <line x1="52" y1="147.0" x2="840" y2="147.0" stroke="#ff9800" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="1.5 3"/>
@@ -31,222 +31,250 @@
   <line x1="52" y1="25.0" x2="840" y2="25.0" stroke="#ff9800" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="1.5 3"/>
   <text x="44" y="28.5" fill="#ff9800" font-size="10" font-weight="500" text-anchor="end">15</text>
   <line x1="52.0" y1="25" x2="52.0" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="52.0" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">29</text>
-  <line x1="78.3" y1="25" x2="78.3" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="78.3" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">30</text>
-  <line x1="104.5" y1="25" x2="104.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="104.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">31</text>
-  <line x1="130.8" y1="25" x2="130.8" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="130.8" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">1</text>
-  <line x1="157.1" y1="25" x2="157.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="157.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">2</text>
-  <line x1="183.3" y1="25" x2="183.3" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="183.3" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">3</text>
-  <line x1="209.6" y1="25" x2="209.6" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="209.6" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">4</text>
-  <line x1="235.9" y1="25" x2="235.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="235.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">5</text>
-  <line x1="262.1" y1="25" x2="262.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="262.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">6</text>
-  <line x1="288.4" y1="25" x2="288.4" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="288.4" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">7</text>
-  <line x1="314.7" y1="25" x2="314.7" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="314.7" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">8</text>
-  <line x1="340.9" y1="25" x2="340.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="340.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">9</text>
-  <line x1="367.2" y1="25" x2="367.2" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="367.2" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">10</text>
-  <line x1="393.5" y1="25" x2="393.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="393.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">11</text>
-  <line x1="419.7" y1="25" x2="419.7" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="419.7" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">12</text>
+  <text x="52.0" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">2</text>
+  <line x1="75.2" y1="25" x2="75.2" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="75.2" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">3</text>
+  <line x1="98.4" y1="25" x2="98.4" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="98.4" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">4</text>
+  <line x1="121.5" y1="25" x2="121.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="121.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">5</text>
+  <line x1="144.7" y1="25" x2="144.7" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="144.7" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">6</text>
+  <line x1="167.9" y1="25" x2="167.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="167.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">7</text>
+  <line x1="191.1" y1="25" x2="191.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="191.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">8</text>
+  <line x1="214.2" y1="25" x2="214.2" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="214.2" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">9</text>
+  <line x1="237.4" y1="25" x2="237.4" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="237.4" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">10</text>
+  <line x1="260.6" y1="25" x2="260.6" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="260.6" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">11</text>
+  <line x1="283.8" y1="25" x2="283.8" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="283.8" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">12</text>
+  <line x1="306.9" y1="25" x2="306.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="306.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">13</text>
+  <line x1="330.1" y1="25" x2="330.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="330.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">14</text>
+  <line x1="353.3" y1="25" x2="353.3" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="353.3" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">15</text>
+  <line x1="376.5" y1="25" x2="376.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="376.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">16</text>
+  <line x1="399.6" y1="25" x2="399.6" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="399.6" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">17</text>
+  <line x1="422.8" y1="25" x2="422.8" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="422.8" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">18</text>
   <line x1="446.0" y1="25" x2="446.0" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="446.0" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">13</text>
-  <line x1="472.3" y1="25" x2="472.3" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="472.3" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">14</text>
-  <line x1="498.5" y1="25" x2="498.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="498.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">15</text>
-  <line x1="524.8" y1="25" x2="524.8" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="524.8" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">16</text>
-  <line x1="551.1" y1="25" x2="551.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="551.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">17</text>
-  <line x1="577.3" y1="25" x2="577.3" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="577.3" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">18</text>
-  <line x1="603.6" y1="25" x2="603.6" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="603.6" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">19</text>
-  <line x1="629.9" y1="25" x2="629.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="629.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">20</text>
-  <line x1="656.1" y1="25" x2="656.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="656.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">21</text>
-  <line x1="682.4" y1="25" x2="682.4" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="682.4" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">22</text>
-  <line x1="708.7" y1="25" x2="708.7" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="708.7" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">23</text>
-  <line x1="734.9" y1="25" x2="734.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="734.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">24</text>
-  <line x1="761.2" y1="25" x2="761.2" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="761.2" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">25</text>
-  <line x1="787.5" y1="25" x2="787.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="787.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">26</text>
-  <line x1="813.7" y1="25" x2="813.7" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="813.7" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">27</text>
+  <text x="446.0" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">19</text>
+  <line x1="469.2" y1="25" x2="469.2" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="469.2" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">20</text>
+  <line x1="492.4" y1="25" x2="492.4" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="492.4" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">21</text>
+  <line x1="515.5" y1="25" x2="515.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="515.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">22</text>
+  <line x1="538.7" y1="25" x2="538.7" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="538.7" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">23</text>
+  <line x1="561.9" y1="25" x2="561.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="561.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">24</text>
+  <line x1="585.1" y1="25" x2="585.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="585.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">25</text>
+  <line x1="608.2" y1="25" x2="608.2" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="608.2" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">26</text>
+  <line x1="631.4" y1="25" x2="631.4" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="631.4" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">27</text>
+  <line x1="654.6" y1="25" x2="654.6" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="654.6" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">28</text>
+  <line x1="677.8" y1="25" x2="677.8" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="677.8" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">29</text>
+  <line x1="700.9" y1="25" x2="700.9" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="700.9" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">30</text>
+  <line x1="724.1" y1="25" x2="724.1" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="724.1" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">1</text>
+  <line x1="747.3" y1="25" x2="747.3" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="747.3" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">2</text>
+  <line x1="770.5" y1="25" x2="770.5" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="770.5" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">3</text>
+  <line x1="793.6" y1="25" x2="793.6" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="793.6" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">4</text>
+  <line x1="816.8" y1="25" x2="816.8" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
+  <text x="816.8" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">5</text>
   <line x1="840.0" y1="25" x2="840.0" y2="208" stroke="#ff9800" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1.5 3"/>
-  <text x="840.0" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">28</text>
-  <path d="M 52.0 208.0 C 65.1 208.0, 65.1 208.0, 78.3 208.0 C 91.4 208.0, 91.4 208.0, 104.5 208.0 C 117.7 208.0, 117.7 208.0, 130.8 208.0 C 143.9 208.0, 143.9 208.0, 157.1 208.0 C 170.2 208.0, 170.2 208.0, 183.3 208.0 C 196.5 208.0, 196.5 208.0, 209.6 208.0 C 222.7 208.0, 222.7 208.0, 235.9 208.0 C 249.0 208.0, 249.0 208.0, 262.1 208.0 C 275.3 208.0, 275.3 208.0, 288.4 208.0 C 301.5 208.0, 301.5 208.0, 314.7 208.0 C 327.8 208.0, 327.8 208.0, 340.9 208.0 C 354.1 208.0, 354.1 208.0, 367.2 208.0 C 380.3 208.0, 380.3 208.0, 393.5 208.0 C 406.6 208.0, 406.6 208.0, 419.7 208.0 C 432.9 208.0, 432.9 208.0, 446.0 208.0 C 459.1 208.0, 459.1 195.8, 472.3 195.8 C 485.4 195.8, 485.4 195.8, 498.5 195.8 C 511.7 195.8, 511.7 208.0, 524.8 208.0 C 537.9 208.0, 537.9 86.0, 551.1 86.0 C 564.2 86.0, 564.2 134.8, 577.3 134.8 C 590.5 134.8, 590.5 159.2, 603.6 159.2 C 616.7 159.2, 616.7 73.8, 629.9 73.8 C 643.0 73.8, 643.0 147.0, 656.1 147.0 C 669.3 147.0, 669.3 159.2, 682.4 159.2 C 695.5 159.2, 695.5 183.6, 708.7 183.6 C 721.8 183.6, 721.8 134.8, 734.9 134.8 C 748.1 134.8, 748.1 110.4, 761.2 110.4 C 774.3 110.4, 774.3 159.2, 787.5 159.2 C 800.6 159.2, 800.6 134.8, 813.7 134.8 C 826.9 134.8, 826.9 171.4, 840.0 171.4 L 840.0 208.0 L 52.0 208.0 Z" fill="url(#areaGradOrange)"/>
-  <path d="M 52.0 208.0 C 65.1 208.0, 65.1 208.0, 78.3 208.0 C 91.4 208.0, 91.4 208.0, 104.5 208.0 C 117.7 208.0, 117.7 208.0, 130.8 208.0 C 143.9 208.0, 143.9 208.0, 157.1 208.0 C 170.2 208.0, 170.2 208.0, 183.3 208.0 C 196.5 208.0, 196.5 208.0, 209.6 208.0 C 222.7 208.0, 222.7 208.0, 235.9 208.0 C 249.0 208.0, 249.0 208.0, 262.1 208.0 C 275.3 208.0, 275.3 208.0, 288.4 208.0 C 301.5 208.0, 301.5 208.0, 314.7 208.0 C 327.8 208.0, 327.8 208.0, 340.9 208.0 C 354.1 208.0, 354.1 208.0, 367.2 208.0 C 380.3 208.0, 380.3 208.0, 393.5 208.0 C 406.6 208.0, 406.6 208.0, 419.7 208.0 C 432.9 208.0, 432.9 208.0, 446.0 208.0 C 459.1 208.0, 459.1 195.8, 472.3 195.8 C 485.4 195.8, 485.4 195.8, 498.5 195.8 C 511.7 195.8, 511.7 208.0, 524.8 208.0 C 537.9 208.0, 537.9 86.0, 551.1 86.0 C 564.2 86.0, 564.2 134.8, 577.3 134.8 C 590.5 134.8, 590.5 159.2, 603.6 159.2 C 616.7 159.2, 616.7 73.8, 629.9 73.8 C 643.0 73.8, 643.0 147.0, 656.1 147.0 C 669.3 147.0, 669.3 159.2, 682.4 159.2 C 695.5 159.2, 695.5 183.6, 708.7 183.6 C 721.8 183.6, 721.8 134.8, 734.9 134.8 C 748.1 134.8, 748.1 110.4, 761.2 110.4 C 774.3 110.4, 774.3 159.2, 787.5 159.2 C 800.6 159.2, 800.6 134.8, 813.7 134.8 C 826.9 134.8, 826.9 171.4, 840.0 171.4" fill="none" stroke="#ff9800" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowOrange)"/>
+  <text x="840.0" y="222" fill="#ff9800" font-size="9.5" font-weight="500" text-anchor="middle">6</text>
+  <path d="M 52.0 208.0 C 63.6 208.0, 63.6 208.0, 75.2 208.0 C 86.8 208.0, 86.8 208.0, 98.4 208.0 C 109.9 208.0, 109.9 208.0, 121.5 208.0 C 133.1 208.0, 133.1 208.0, 144.7 208.0 C 156.3 208.0, 156.3 208.0, 167.9 208.0 C 179.5 208.0, 179.5 208.0, 191.1 208.0 C 202.6 208.0, 202.6 208.0, 214.2 208.0 C 225.8 208.0, 225.8 208.0, 237.4 208.0 C 249.0 208.0, 249.0 208.0, 260.6 208.0 C 272.2 208.0, 272.2 208.0, 283.8 208.0 C 295.4 208.0, 295.4 208.0, 306.9 208.0 C 318.5 208.0, 318.5 195.8, 330.1 195.8 C 341.7 195.8, 341.7 195.8, 353.3 195.8 C 364.9 195.8, 364.9 208.0, 376.5 208.0 C 388.1 208.0, 388.1 86.0, 399.6 86.0 C 411.2 86.0, 411.2 134.8, 422.8 134.8 C 434.4 134.8, 434.4 159.2, 446.0 159.2 C 457.6 159.2, 457.6 73.8, 469.2 73.8 C 480.8 73.8, 480.8 147.0, 492.4 147.0 C 503.9 147.0, 503.9 159.2, 515.5 159.2 C 527.1 159.2, 527.1 183.6, 538.7 183.6 C 550.3 183.6, 550.3 134.8, 561.9 134.8 C 573.5 134.8, 573.5 110.4, 585.1 110.4 C 596.6 110.4, 596.6 159.2, 608.2 159.2 C 619.8 159.2, 619.8 134.8, 631.4 134.8 C 643.0 134.8, 643.0 159.2, 654.6 159.2 C 666.2 159.2, 666.2 195.8, 677.8 195.8 C 689.4 195.8, 689.4 195.8, 700.9 195.8 C 712.5 195.8, 712.5 147.0, 724.1 147.0 C 735.7 147.0, 735.7 195.8, 747.3 195.8 C 758.9 195.8, 758.9 195.8, 770.5 195.8 C 782.1 195.8, 782.1 171.4, 793.6 171.4 C 805.2 171.4, 805.2 195.8, 816.8 195.8 C 828.4 195.8, 828.4 183.6, 840.0 183.6 L 840.0 208.0 L 52.0 208.0 Z" fill="url(#areaGradOrange)"/>
+  <path d="M 52.0 208.0 C 63.6 208.0, 63.6 208.0, 75.2 208.0 C 86.8 208.0, 86.8 208.0, 98.4 208.0 C 109.9 208.0, 109.9 208.0, 121.5 208.0 C 133.1 208.0, 133.1 208.0, 144.7 208.0 C 156.3 208.0, 156.3 208.0, 167.9 208.0 C 179.5 208.0, 179.5 208.0, 191.1 208.0 C 202.6 208.0, 202.6 208.0, 214.2 208.0 C 225.8 208.0, 225.8 208.0, 237.4 208.0 C 249.0 208.0, 249.0 208.0, 260.6 208.0 C 272.2 208.0, 272.2 208.0, 283.8 208.0 C 295.4 208.0, 295.4 208.0, 306.9 208.0 C 318.5 208.0, 318.5 195.8, 330.1 195.8 C 341.7 195.8, 341.7 195.8, 353.3 195.8 C 364.9 195.8, 364.9 208.0, 376.5 208.0 C 388.1 208.0, 388.1 86.0, 399.6 86.0 C 411.2 86.0, 411.2 134.8, 422.8 134.8 C 434.4 134.8, 434.4 159.2, 446.0 159.2 C 457.6 159.2, 457.6 73.8, 469.2 73.8 C 480.8 73.8, 480.8 147.0, 492.4 147.0 C 503.9 147.0, 503.9 159.2, 515.5 159.2 C 527.1 159.2, 527.1 183.6, 538.7 183.6 C 550.3 183.6, 550.3 134.8, 561.9 134.8 C 573.5 134.8, 573.5 110.4, 585.1 110.4 C 596.6 110.4, 596.6 159.2, 608.2 159.2 C 619.8 159.2, 619.8 134.8, 631.4 134.8 C 643.0 134.8, 643.0 159.2, 654.6 159.2 C 666.2 159.2, 666.2 195.8, 677.8 195.8 C 689.4 195.8, 689.4 195.8, 700.9 195.8 C 712.5 195.8, 712.5 147.0, 724.1 147.0 C 735.7 147.0, 735.7 195.8, 747.3 195.8 C 758.9 195.8, 758.9 195.8, 770.5 195.8 C 782.1 195.8, 782.1 171.4, 793.6 171.4 C 805.2 171.4, 805.2 195.8, 816.8 195.8 C 828.4 195.8, 828.4 183.6, 840.0 183.6" fill="none" stroke="#ff9800" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glowOrange)"/>
   <g>
-    <title>Thu, Oct 29, 2026: 0 contributions</title>
+    <title>Mon, Nov 02, 2026: 0 contributions</title>
     <circle cx="52.0" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
     <circle cx="52.0" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
-    <title>Fri, Oct 30, 2026: 0 contributions</title>
-    <circle cx="78.3" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="78.3" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
-  </g>
-  <g>
-    <title>Sat, Oct 31, 2026: 0 contributions</title>
-    <circle cx="104.5" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="104.5" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
-  </g>
-  <g>
-    <title>Sun, Nov 01, 2026: 0 contributions</title>
-    <circle cx="130.8" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="130.8" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
-  </g>
-  <g>
-    <title>Mon, Nov 02, 2026: 0 contributions</title>
-    <circle cx="157.1" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="157.1" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
-  </g>
-  <g>
     <title>Tue, Nov 03, 2026: 0 contributions</title>
-    <circle cx="183.3" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="183.3" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="75.2" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="75.2" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Wed, Nov 04, 2026: 0 contributions</title>
-    <circle cx="209.6" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="209.6" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="98.4" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="98.4" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Thu, Nov 05, 2026: 0 contributions</title>
-    <circle cx="235.9" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="235.9" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="121.5" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="121.5" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Fri, Nov 06, 2026: 0 contributions</title>
-    <circle cx="262.1" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="262.1" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="144.7" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="144.7" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Sat, Nov 07, 2026: 0 contributions</title>
-    <circle cx="288.4" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="288.4" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="167.9" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="167.9" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Sun, Nov 08, 2026: 0 contributions</title>
-    <circle cx="314.7" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="314.7" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="191.1" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="191.1" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Mon, Nov 09, 2026: 0 contributions</title>
-    <circle cx="340.9" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="340.9" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="214.2" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="214.2" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Tue, Nov 10, 2026: 0 contributions</title>
-    <circle cx="367.2" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="367.2" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="237.4" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="237.4" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Wed, Nov 11, 2026: 0 contributions</title>
-    <circle cx="393.5" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="393.5" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="260.6" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="260.6" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Thu, Nov 12, 2026: 0 contributions</title>
-    <circle cx="419.7" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="419.7" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="283.8" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="283.8" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Fri, Nov 13, 2026: 0 contributions</title>
-    <circle cx="446.0" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="446.0" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="306.9" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="306.9" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Sat, Nov 14, 2026: 1 contributions</title>
-    <circle cx="472.3" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="472.3" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="330.1" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="330.1" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Sun, Nov 15, 2026: 1 contributions</title>
-    <circle cx="498.5" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="498.5" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="353.3" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="353.3" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Mon, Nov 16, 2026: 0 contributions</title>
-    <circle cx="524.8" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="524.8" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="376.5" cy="208.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="376.5" cy="208.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Tue, Nov 17, 2026: 10 contributions</title>
-    <circle cx="551.1" cy="86.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="551.1" cy="86.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="399.6" cy="86.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="399.6" cy="86.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Wed, Nov 18, 2026: 6 contributions</title>
-    <circle cx="577.3" cy="134.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="577.3" cy="134.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="422.8" cy="134.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="422.8" cy="134.8" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Thu, Nov 19, 2026: 4 contributions</title>
-    <circle cx="603.6" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="603.6" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="446.0" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="446.0" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Fri, Nov 20, 2026: 11 contributions</title>
-    <circle cx="629.9" cy="73.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="629.9" cy="73.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="469.2" cy="73.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="469.2" cy="73.8" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Sat, Nov 21, 2026: 5 contributions</title>
-    <circle cx="656.1" cy="147.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="656.1" cy="147.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="492.4" cy="147.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="492.4" cy="147.0" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Sun, Nov 22, 2026: 4 contributions</title>
-    <circle cx="682.4" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="682.4" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="515.5" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="515.5" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Mon, Nov 23, 2026: 2 contributions</title>
-    <circle cx="708.7" cy="183.6" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="708.7" cy="183.6" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="538.7" cy="183.6" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="538.7" cy="183.6" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Tue, Nov 24, 2026: 6 contributions</title>
-    <circle cx="734.9" cy="134.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="734.9" cy="134.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="561.9" cy="134.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="561.9" cy="134.8" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Wed, Nov 25, 2026: 8 contributions</title>
-    <circle cx="761.2" cy="110.4" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="761.2" cy="110.4" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="585.1" cy="110.4" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="585.1" cy="110.4" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Thu, Nov 26, 2026: 4 contributions</title>
-    <circle cx="787.5" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="787.5" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="608.2" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="608.2" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
     <title>Fri, Nov 27, 2026: 6 contributions</title>
-    <circle cx="813.7" cy="134.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="813.7" cy="134.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <circle cx="631.4" cy="134.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="631.4" cy="134.8" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
   <g>
-    <title>Sat, Nov 28, 2026: 3 contributions</title>
-    <circle cx="840.0" cy="171.4" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
-    <circle cx="840.0" cy="171.4" r="1.4" fill="#ffffff" opacity="0.85"/>
+    <title>Sat, Nov 28, 2026: 4 contributions</title>
+    <circle cx="654.6" cy="159.2" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="654.6" cy="159.2" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Sun, Nov 29, 2026: 1 contributions</title>
+    <circle cx="677.8" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="677.8" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Mon, Nov 30, 2026: 1 contributions</title>
+    <circle cx="700.9" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="700.9" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Tue, Dec 01, 2026: 5 contributions</title>
+    <circle cx="724.1" cy="147.0" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="724.1" cy="147.0" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Wed, Dec 02, 2026: 1 contributions</title>
+    <circle cx="747.3" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="747.3" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Thu, Dec 03, 2026: 1 contributions</title>
+    <circle cx="770.5" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="770.5" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Fri, Dec 04, 2026: 3 contributions</title>
+    <circle cx="793.6" cy="171.4" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="793.6" cy="171.4" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Sat, Dec 05, 2026: 1 contributions</title>
+    <circle cx="816.8" cy="195.8" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="816.8" cy="195.8" r="1.4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <title>Sun, Dec 06, 2026: 2 contributions</title>
+    <circle cx="840.0" cy="183.6" r="3.8" fill="#ff9800" stroke="#22272e" stroke-width="1.2"/>
+    <circle cx="840.0" cy="183.6" r="1.4" fill="#ffffff" opacity="0.85"/>
   </g>
 </svg>
