@@ -23,7 +23,7 @@
   <circle cx="60" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="60" cy="170" r="21.0"
     fill="none" stroke="#00C6FF" stroke-width="6"
-    stroke-dasharray="14.74 117.20"
+    stroke-dasharray="14.66 117.29"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="60" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">11%</text>
@@ -32,7 +32,7 @@
   <circle cx="116" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="116" cy="170" r="21.0"
     fill="none" stroke="#00C6FF" stroke-width="6"
-    stroke-dasharray="25.80 106.15"
+    stroke-dasharray="25.66 106.29"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="116" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">19%</text>
@@ -41,16 +41,16 @@
   <circle cx="172" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="172" cy="170" r="21.0"
     fill="none" stroke="#00C6FF" stroke-width="6"
-    stroke-dasharray="19.90 112.04"
+    stroke-dasharray="20.53 111.42"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="172" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">15%</text>
   <text x="172" y="200" fill="#8b949e" font-size="9" text-anchor="middle">Wed</text>
-  <text x="172" y="212" fill="#8b949e" font-size="8" text-anchor="middle">27</text>
+  <text x="172" y="212" fill="#8b949e" font-size="8" text-anchor="middle">28</text>
   <circle cx="228" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="228" cy="170" r="21.0"
     fill="none" stroke="#00C6FF" stroke-width="6"
-    stroke-dasharray="11.06 120.89"
+    stroke-dasharray="11.00 120.95"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="228" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">8%</text>
@@ -59,7 +59,7 @@
   <circle cx="284" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="284" cy="170" r="21.0"
     fill="none" stroke="#00C6FF" stroke-width="6"
-    stroke-dasharray="22.85 109.10"
+    stroke-dasharray="22.72 109.22"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="284" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">17%</text>
@@ -68,7 +68,7 @@
   <circle cx="340" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="340" cy="170" r="21.0"
     fill="none" stroke="#39d353" stroke-width="6"
-    stroke-dasharray="19.17 112.78"
+    stroke-dasharray="19.06 112.89"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="340" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">14%</text>
@@ -77,7 +77,7 @@
   <circle cx="396" cy="170" r="21.0" fill="none" stroke="#30363d" stroke-width="6"/>
   <circle cx="396" cy="170" r="21.0"
     fill="none" stroke="#39d353" stroke-width="6"
-    stroke-dasharray="18.43 113.52"
+    stroke-dasharray="18.33 113.62"
     stroke-dashoffset="32.99"
     stroke-linecap="round"/>
   <text x="396" y="175" fill="#e6edf3" font-size="9" text-anchor="middle" font-weight="700">13%</text>
