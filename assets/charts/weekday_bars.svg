@@ -45,8 +45,8 @@
   <rect x="435.0" y="72.0" width="56" height="120.0" rx="5" fill="#39d353" opacity="0.90"><title>Sat: 28 contributions</title></rect>
   <text x="463.0" y="65.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">28</text>
   <text x="463.0" y="210" fill="#8b949e" font-size="12" text-anchor="middle">Sat</text>
-  <rect x="511.0" y="84.9" width="56" height="107.1" rx="5" fill="#39d353" opacity="0.90"><title>Sun: 25 contributions</title></rect>
-  <text x="539.0" y="77.9" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">25</text>
+  <rect x="511.0" y="80.6" width="56" height="111.4" rx="5" fill="#39d353" opacity="0.90"><title>Sun: 26 contributions</title></rect>
+  <text x="539.0" y="73.6" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">26</text>
   <text x="539.0" y="210" fill="#8b949e" font-size="12" text-anchor="middle">Sun</text>
   <circle cx="530" cy="22" r="5" fill="#00C6FF"/>
   <text x="539" y="26" fill="#8b949e" font-size="10">Weekday</text>
