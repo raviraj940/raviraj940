@@ -20,13 +20,13 @@
   <rect width="660" height="240" rx="16" fill="url(#bg)" stroke="#30363d" stroke-width="1.5"/>
   <text x="24" y="30" fill="#e6edf3" font-size="15" font-weight="700">📅 Contributions by Weekday</text>
   <line x1="55" y1="154.5" x2="640" y2="154.5" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="47" y="158.5" fill="#8b949e" font-size="10" text-anchor="end">0</text>
+  <text x="47" y="158.5" fill="#8b949e" font-size="10" text-anchor="end">1</text>
   <line x1="55" y1="117.0" x2="640" y2="117.0" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="47" y="121.0" fill="#8b949e" font-size="10" text-anchor="end">0</text>
+  <text x="47" y="121.0" fill="#8b949e" font-size="10" text-anchor="end">2</text>
   <line x1="55" y1="79.5" x2="640" y2="79.5" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="47" y="83.5" fill="#8b949e" font-size="10" text-anchor="end">0</text>
+  <text x="47" y="83.5" fill="#8b949e" font-size="10" text-anchor="end">3</text>
   <line x1="55" y1="42.0" x2="640" y2="42.0" stroke="#30363d" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="47" y="46.0" fill="#8b949e" font-size="10" text-anchor="end">1</text>
+  <text x="47" y="46.0" fill="#8b949e" font-size="10" text-anchor="end">5</text>
   <rect x="55.0" y="190.0" width="56" height="2.0" rx="5" fill="#00C6FF" opacity="0.90"><title>Mon: 0 contributions</title></rect>
   <text x="83.0" y="178.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">0</text>
   <text x="83.0" y="210" fill="#8b949e" font-size="12" text-anchor="middle">Mon</text>
@@ -39,11 +39,11 @@
   <rect x="283.0" y="190.0" width="56" height="2.0" rx="5" fill="#00C6FF" opacity="0.90"><title>Thu: 0 contributions</title></rect>
   <text x="311.0" y="178.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">0</text>
   <text x="311.0" y="210" fill="#8b949e" font-size="12" text-anchor="middle">Thu</text>
-  <rect x="359.0" y="190.0" width="56" height="2.0" rx="5" fill="#00C6FF" opacity="0.90"><title>Fri: 0 contributions</title></rect>
-  <text x="387.0" y="178.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">0</text>
+  <rect x="359.0" y="102.0" width="56" height="90.0" rx="5" fill="#00C6FF" opacity="0.90"><title>Fri: 3 contributions</title></rect>
+  <text x="387.0" y="95.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">3</text>
   <text x="387.0" y="210" fill="#8b949e" font-size="12" text-anchor="middle">Fri</text>
-  <rect x="435.0" y="190.0" width="56" height="2.0" rx="5" fill="#39d353" opacity="0.90"><title>Sat: 0 contributions</title></rect>
-  <text x="463.0" y="178.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">0</text>
+  <rect x="435.0" y="42.0" width="56" height="150.0" rx="5" fill="#39d353" opacity="0.90"><title>Sat: 5 contributions</title></rect>
+  <text x="463.0" y="35.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">5</text>
   <text x="463.0" y="210" fill="#8b949e" font-size="12" text-anchor="middle">Sat</text>
   <rect x="511.0" y="190.0" width="56" height="2.0" rx="5" fill="#39d353" opacity="0.90"><title>Sun: 0 contributions</title></rect>
   <text x="539.0" y="178.0" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="middle">0</text>
